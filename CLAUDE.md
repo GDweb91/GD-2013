@@ -342,6 +342,9 @@ GD-2013/
 ### Deactivated Pages (orphaned, no live links, kept as `-off.html`)
 - `boston-webdesign-for-non-profits-off.html` — formerly `boston-webdesign-for-non-profits.html` (Non-profit web design). 2026-10-29: both the old URL and the `-off` URL now 301 → `church-nonprofit-web-design-boston-ma.html` (rebuilt content). **Verified live 2026-10-29** in a browser: both redirect to the church page, which returns 200.
 
+### Case Studies (WordPress, not static)
+- Case studies live in WP, not as static pages: `/gd-blog/case-studies/` (page 305) and `/gd-blog/case-studies/gentex-scaffolds/` (page 306, published 2026-12-15). They use the theme template **Full-Width, Own Hero (No Sidebar)** (`page-full-width-own-hero.php`), which skips the theme's standard hero so the page can carry its own. The Gentex cards on the Everett SEO (EN/ES), Malden SEO, Everett web design and Somerville SEO pages link to it. Gentex is in **Lexington, MA** (formerly Everett).
+
 ---
 
 ## Navigation Structure

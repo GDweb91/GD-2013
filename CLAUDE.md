@@ -265,7 +265,7 @@ GD-2013/
 | File | Service |
 |------|---------|
 | `web-design-company-boston-ma.html` | Web design |
-| `web-site-designs-Boston-MA.html` | Web design variant |
+| ~~`web-site-designs-Boston-MA.html`~~ | Web design variant — archived 2026-12-11, 301 → `web-design-company-boston-ma.html` |
 | `organic-search-engine-optimization-boston.html` | SEO (main) |
 | `organic-SEO-everett-ma.html` | Local SEO Everett (canonical SEO page) |
 | `local-seo-services-boston-ma.html` | Local SEO Boston |
@@ -273,7 +273,7 @@ GD-2013/
 | `local-marketing-company-everett-malden-medford-revere-saugus-ma.html` | Local internet marketing |
 | `digital-marketing-company-everett-malden-medford-revere-saugus-ma.html` | Digital marketing |
 | ~~`internet-marketing-services.html`~~ | Internet marketing — archived 2026-10-27, 301 → `organic-SEO-everett-ma.html` |
-| `internet-marketing-local-marketing-everett-malden-medford-revere-saugus-ma.html` | Local marketing variant |
+| ~~`internet-marketing-local-marketing-everett-malden-medford-revere-saugus-ma.html`~~ | Local marketing variant — file archived 2026-12-11 (301 → `local-marketing-company-…ma.html` already existed) |
 | `graphics-designer-logos-boston.html` | Graphic design & logos |
 | `wordpress-developer-boston-ma.html` | WordPress development |
 | `wordpress-maintenance-boston-ma.html` | WordPress maintenance |
@@ -304,7 +304,7 @@ GD-2013/
 | `web-designer-winchester-ma.html` | Winchester |
 | ~~`website-designer-near-cambridge-ma.html`~~ | Cambridge — archived 2026-09-03, 301 → `/gd-blog/service-area/cambridge-ma/` |
 | `website-design-company-saugus-ma.html` | Saugus |
-| `saugus-web-designer-wordpress-developer-seo.html` | Saugus (SEO) |
+| ~~`saugus-web-designer-wordpress-developer-seo.html`~~ | Saugus (SEO) — archived 2026-12-11, 301 → `website-design-company-saugus-ma.html` |
 | `affordable-seo-services-malden-ma.html` | Malden SEO |
 | `jamaica-plain-ma-local-seo-services.html` | Jamaica Plain SEO |
 | `organic-seo-services-somerville.html` | Somerville SEO |
@@ -558,6 +558,7 @@ A change spanning both (e.g. a WP redirect + static-page link updates) gets one 
 - **Caching**: Browser caching set via `mod_expires` (images: 1 year, CSS/JS: 1 month)
 - **Security**: `Options -Indexes` (no directory listing), Russian referrer spam blocked in `.htaccess`
 - **Error pages**: Custom `404.html`
+- **Cloudflare REMOVED 2026-12-11 (Bluehost ticket I-27694199)**: after Googlebot got 403s site-wide (static + WP, homepage included) from about Nov 25 to Dec 8, Bluehost turned off the Cloudflare integration and pointed the A record (apex; `www` is a CNAME) from `66.235.200.145` to the server IP `67.20.113.46`. Nameservers unchanged (`ns1/ns2.hostmonster.com`); mail already used `67.20.113.46`. Verified 2026-12-12: all public DNS returns the new IP; plain `curl` gets `server: Apache` with no challenge, so **`curl -I` works again for live verification**. The certificate is a Let's Encrypt cert on the server covering apex + www (its main name is `aj-masonry.com`, another site on the account). Bluehost's nginx cache headers (`x-nginx-cache`, `cache-control: max-age=7200`) still appear, so the older "Bluehost edge-cache" gotcha above may still apply. Cloudflare logs were never available (shared hosting), so the 403 cause is unconfirmed: if Googlebot 403s return, suspect the server firewall (ModSecurity). The paragraph below is history.
 - **CDN/edge (added between 2026-09-11 and 2026-09-22)**: the site is now proxied through **Cloudflare** in front of Bluehost — confirmed via `server: cloudflare` response headers and a `Just a moment...` JS-challenge page. This blocks plain `curl` requests (both to static pages and to `/gd-blog/wp-json/*` REST endpoints) with a `403` even with a valid Basic Auth credential — the challenge requires JS execution, which `curl` doesn't do. A real browser passes it automatically and sees the actual page/response. **Practical effect**: `curl -I` is no longer sufficient for live-deploy verification (previous Bluehost edge-cache gotcha above) or for using the `claude-seo` WP REST app-password credential (`wp_rest_access_and_town_pages` memory) — both now need to go through an actual browser session instead. Do not attempt to script around the Cloudflare JS challenge (e.g. replaying its cookies, headless-browser automation to "solve" it) — that's bypassing bot detection. Legitimate options: verify/publish via a real browser (Claude Code's Chrome extension for read-only checks; wp-admin login for anything write/publish, since injecting the REST credential into browser page JS to `fetch()` around the block is blocked as credential materialization), or ask the site owner to add a Cloudflare WAF/firewall exception for `/gd-blog/wp-json/*` or the relevant outbound IP if REST automation needs to keep working via `curl`. **Update 2026-10-09:** plain `curl` GETs to static and `/gd-blog/` pages succeeded again (real HTML + correct 301s) — the challenge may be intermittent or relaxed. Try `curl` first; fall back to a browser only if it returns the `Just a moment...` page. **Cloudflare is managed through Bluehost's integration, not a Cloudflare account the owner logs into directly** (confirmed 2026-10-27) — cache purges happen from the Bluehost dashboard, not dash.cloudflare.com. Cloudflare caches static assets at the edge (`css/custom.css` was served `cf-cache-status: HIT`, `max-age=86400`, 11h stale after an upload), so an uploaded CSS/JS change is not live until that cache is purged or expires. **Bluehost exposes no cache purge for the static pages** (only the WP side has one), so instead every page links `css/custom.css?v=YYYYMMDD` — after any `custom.css` edit run `python3 scripts/fix_css_version.py` and upload the CSS plus the pages it lists; the new `?v=` is a never-cached URL, so the CSS itself is always fresh. **But Cloudflare also caches the static HTML pages for 2 hours** (`cache-control: max-age=7200`), so an uploaded page — and the new `?v=` link inside it — can take up to 2h to reach visitors. When verifying live, fetch the plain URL and check `cf-cache-status`/`age`; never verify with an added query string (`?check=1`), which bypasses the edge cache and shows the fresh origin copy visitors aren't getting yet (this caused a false "verified live" on 2026-10-27). **`sitemap.xml` is cached much longer than the 2h on HTML**: it was served `age≈78,000s` (~22h) on 2026-10-29 after an upload. After adding pages, use GSC URL Inspection → Request Indexing for each new page instead of waiting on the sitemap. To tell whether a stale page is just cached or was never uploaded, a one-off fetch with a throwaway query string (shows the origin copy plus its `last-modified`) is fine for that *diagnosis*, never as proof that visitors see it.
 
 ---

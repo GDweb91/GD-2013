@@ -23,6 +23,9 @@ RewriteRule ^index\.html$ https://gdprowebdesigns.com/ [R=301,L]
 # Use PHP5.3 Single php.ini as default
 
 RewriteEngine On
+# --- 2026-12-12: www -> non-www (Cloudflare removed 12-11; one hop, also covers http://www) ---
+RewriteCond %{HTTP_HOST} ^www\.gdprowebdesigns\.com$ [NC]
+RewriteRule ^(.*)$ https://gdprowebdesigns.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 #RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.html\ HTTPS/
@@ -227,6 +230,15 @@ RewriteRule ^boston-webdesign-for-non-profits(-off)?\.html$ https://gdprowebdesi
 # Easy to say/type on a call. Real GBP review link, verified live via curl -I.
 RewriteCond %{HTTP_HOST} ^(www\.)?gdprowebdesigns\.com$
 RewriteRule ^review/?$ https://g.page/r/CY2l1DPJt5fMEAI/review [R=301,L]
+
+# --- 2026-12-11: duplicate pages consolidated (seo-analyze) ---
+# Second Saugus page -> the one Saugus page we keep; duplicate Boston web design page
+# (no in-body inbound links) -> the main web design page.
+RewriteCond %{HTTP_HOST} ^(www\.)?gdprowebdesigns\.com$
+RewriteRule ^saugus-web-designer-wordpress-developer-seo\.html$ https://gdprowebdesigns.com/website-design-company-saugus-ma.html [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^(www\.)?gdprowebdesigns\.com$
+RewriteRule ^web-site-designs-Boston-MA\.html$ https://gdprowebdesigns.com/web-design-company-boston-ma.html [R=301,L]
 
 # BEGIN WordPress
 # The directives (lines) between "BEGIN WordPress" and "END WordPress" are

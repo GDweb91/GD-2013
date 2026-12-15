@@ -36,7 +36,6 @@ ACTIVE = {
     'wordpress-developer-boston-ma.html': 'services',
     'wordpress-maintenance-boston-ma.html': 'services',
     'web-design-FAQ.html': 'services',
-    'web-site-designs-Boston-MA.html': 'services',
     'local-website-developer-near-me.html': 'services',
     # location / service-area pages
     'somerville-ma-web-designer.html': 'services',
@@ -56,7 +55,6 @@ ACTIVE = {
     'web-designer-winchester-ma.html': 'services',
     'website-designer-near-cambridge-ma.html': 'services',
     'website-design-company-saugus-ma.html': 'services',
-    'saugus-web-designer-wordpress-developer-seo.html': 'services',
     # spanish service pages
     'disenador-paginas-web-freelancer-boston.html': 'services',
     'chelsea-ma-disenador-web-wordpress.html': 'services',
@@ -76,7 +74,6 @@ ACTIVE = {
     'local-marketing-company-everett-malden-medford-revere-saugus-ma.html': 'marketing',
     'digital-marketing-company-everett-malden-medford-revere-saugus-ma.html': 'marketing',
     'internet-marketing-services.html': 'marketing',
-    'internet-marketing-local-marketing-everett-malden-medford-revere-saugus-ma.html': 'marketing',
     'ai-search-visibility-audit-boston-ma.html': 'marketing',
     # about
     'about-gd-freelance-web-designer-boston.html': 'about',

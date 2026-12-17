@@ -542,6 +542,8 @@ A separate WordPress installation lives at `/gd-blog/`. The static site links to
 
 The static HTML `.htaccess` includes the WordPress mod_rewrite block so WP can function at its subpath.
 
+**Static vs. WordPress — DECIDED 2026-12-17 (owner confirmed):** do **not** migrate the site to WordPress. Keep the homepage, service pages and main town pages (Everett included) as static HTML: over the prior 12 months static pages earned ~192 Google clicks vs. ~12 for WP, and moving URLs adds ranking risk with no clear gain (the owner's test: a move only makes sense if it can't hurt rankings — real calls come from Google). WordPress is for the contact form, blog/news posts, remote/national-client pages and case studies (`/gd-blog/case-studies/`). This replaces the 2026-09-03 rule "new town pages go in WordPress": new town pages are static unless the owner decides otherwise.
+
 **Git repos — two separate repos, one per system (settled 2026-10-10):**
 | What | Local path | GitHub |
 |---|---|---|

@@ -43,5 +43,106 @@
   ],
   "onpage_skip": [
     "404.html"
+  ],
+  "link_targets": [
+    {
+      "page": "wordpress-maintenance-boston-ma.html",
+      "phrases": [
+        "website maintenance",
+        "wordpress maintenance",
+        "maintenance plan",
+        "maintenance services",
+        "website support",
+        "support plan",
+        "mantenimiento web",
+        "mantenimiento de sitios"
+      ]
+    },
+    {
+      "page": "fix-wordpress-issues-boston-ma.html",
+      "phrases": [
+        "fix wordpress",
+        "wordpress repair",
+        "wordpress troubleshooting",
+        "broken wordpress",
+        "hacked",
+        "malware cleanup",
+        "white screen"
+      ]
+    },
+    {
+      "page": "PPC-adwords-advertising-boston.html",
+      "phrases": [
+        "google ads",
+        "adwords",
+        "pay-per-click",
+        "pay per click",
+        "ppc"
+      ]
+    },
+    {
+      "page": "graphics-designer-logos-boston.html",
+      "phrases": [
+        "logo design",
+        "graphic design",
+        "diseño gráfico",
+        "diseño de logo"
+      ]
+    },
+    {
+      "page": "wordpress-developer-boston-ma.html",
+      "phrases": [
+        "wordpress developer",
+        "wordpress development",
+        "woocommerce",
+        "desarrollo wordpress",
+        "desarrollador wordpress"
+      ]
+    },
+    {
+      "page": "ai-search-visibility-audit-boston-ma.html",
+      "phrases": [
+        "ai search",
+        "chatgpt",
+        "ai overview",
+        "perplexity",
+        "answer engine"
+      ]
+    },
+    {
+      "page": "church-nonprofit-web-design-boston-ma.html",
+      "phrases": [
+        "nonprofit",
+        "non-profit",
+        "church",
+        "iglesia"
+      ]
+    },
+    {
+      "page": "web-design-for-restaurants-boston-ma.html",
+      "phrases": [
+        "restaurant website",
+        "restaurant web design",
+        "online menu",
+        "online ordering"
+      ]
+    },
+    {
+      "page": "contractor-seo-services-boston-ma.html",
+      "phrases": [
+        "contractor",
+        "contratista"
+      ]
+    },
+    {
+      "page": "/gd-blog/case-studies/gentex-scaffolds/",
+      "phrases": [
+        "gentex"
+      ]
+    }
+  ],
+  "link_opps_skip": [
+    "404.html",
+    "sitemap.html"
   ]
 }

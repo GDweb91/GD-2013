@@ -282,7 +282,7 @@ GD-2013/
 | `local-website-developer-near-me.html` | Near me targeting |
 | `web-design-for-restaurants-boston-ma.html` | Restaurant design |
 | `church-nonprofit-web-design-boston-ma.html` | Church & nonprofit web design (added 2026-10-29, competitor-gap #1; replaces the deactivated non-profit page) |
-| `portfolio-website-design-development-boston-ma.html` | Web portfolio |
+| `portfolio-website-design-development-boston-ma.html` | Web portfolio. Since 2026-12-17 it leads with Gentex (links to the WP case study), HD Hardwood Flooring (`hdhardwoodflooring.com`, no hyphen) and Paisano (`paisanorestaurantbar.com`; the old `paisanowaltham.com` is a Coming Soon page). Card images are 800×577 JPGs in `img/web-design/` made from the owner's screenshots; the original multi-MB PNG screenshots are never uploaded or committed |
 | `portfolio-graphics-design-boston-everett-ma.html` | Graphic design portfolio |
 
 ### Location / Service Area Pages (EN)
@@ -482,7 +482,7 @@ Any label text in the same anchor (e.g. `Llámenos al `, `Tel: `) is preserved o
 ### Bilingual SEO
 - English primary site at root (`/`)
 - Spanish pages at root level with ES slugs (`inicio.html`, `disenador-*`, etc.)
-- hreflang pairs (each page carries the same `en` / `es` / `x-default`→EN trio): `index.html`↔`inicio.html`, `about-…`↔`acerca-de-…`, `freelance-web-designer-developer-boston-ma.html`↔`disenador-paginas-web-freelancer-boston.html`, `chelsea-web-design-…`↔`chelsea-ma-disenador-…`, `organic-SEO-everett-ma.html`↔`posicionamiento-seo-everett-ma.html`. Other Spanish pages are standalone. **Known gap (2026-11-14):** `lynn-ma-disenador-sitios-web-wordpress.html` carries the trio but `lynn-ma-web-designer-web-developer.html` does not, so Google ignores that pair until the EN side gets it too. When adding a pair, put the trio on BOTH pages (a one-sided hreflang is ignored by Google) and set `<html lang="es">` — `fix_schema.py` reads it for `inLanguage`
+- hreflang pairs (each page carries the same `en` / `es` / `x-default`→EN trio): `index.html`↔`inicio.html`, `about-…`↔`acerca-de-…`, `freelance-web-designer-developer-boston-ma.html`↔`disenador-paginas-web-freelancer-boston.html`, `chelsea-web-design-…`↔`chelsea-ma-disenador-…`, `organic-SEO-everett-ma.html`↔`posicionamiento-seo-everett-ma.html`, `lynn-ma-web-designer-web-developer.html`↔`lynn-ma-disenador-sitios-web-wordpress.html` (EN side added 2026-12-18; before that only the ES page carried the trio, so Google ignored the pair). Other Spanish pages are standalone. When adding a pair, put the trio on BOTH pages (a one-sided hreflang is ignored by Google) and set `<html lang="es">` — `fix_schema.py` reads it for `inLanguage`
 
 ### Canonical URLs
 - Every page has `<link rel="canonical" href="https://gdprowebdesigns.com/[page]">`

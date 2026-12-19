@@ -116,6 +116,61 @@ towns:
       drive_from_everett: "about an hour"
     status: "REWRITTEN + published 2026-12-19 (post 104: post_content + city_intro + city_faqs)"
 
+  - slug: lexington-ma
+    town: Lexington
+    county: Middlesex
+    priority: P1            # current client here (Gentex)
+    business_districts: [Lexington Center (Massachusetts Avenue), Hayden Avenue research campus, Hartwell Avenue]
+    landmarks: [Battle Green]
+    primary_industries: [life sciences and biotech, technology and B2B, shops and restaurants, professional services]
+    real_project:
+      name: Gentex Scaffolds
+      one_liner: "Scaffold manufacturer since 1945, first in Everett, now in Lexington. CURRENT client since 2015; NAMED on the page with links to /gd-blog/case-studies/gentex-scaffolds/. Use only claims in the published case study (top 3 'curved scaffolding', top 5 'scaffolding made in usa', monthly quote requests)."
+    verified_facts:   # web-checked 2026-12-19
+      population_2020: 34454
+      hayden_campus: "45-75 Hayden Ave, ~612,000 sq ft of lab space next to Route 2 / I-95"
+      life_sciences: "48 life-sciences companies by 2022; Hartwell Ave rezoned for lab use"
+      drive_from_everett: "about half an hour (owner confirmed 2026-12-19)"
+    status: "REWRITTEN + published 2026-12-19 (post 90), indexable, removed from gd-town-noindex.php, map URL set by owner."
+
+  - slug: brockton-ma
+    town: Brockton
+    county: Plymouth
+    priority: P1            # past clients here
+    neighbor_towns: [Stoughton, Easton, Avon, Abington]
+    business_districts: [Downtown Main Street, Campello]
+    primary_industries: [restaurants, contractors and auto services, multilingual small businesses]
+    real_project:
+      name: null
+      one_liner: "Two Brockton restaurants, many years ago (owner 2026-12-19: names not remembered). Owner drove to Brockton to meet them. Never invent names, dates or results."
+    verified_facts:   # web-checked 2026-12-19
+      population_2020: 105643
+      nickname: "City of Champions"
+      county_seat: "one of Plymouth County's two seats (with Plymouth)"
+      communities: "more Cape Verdean residents than any other US city (WGBH 2025) + large Haitian community"
+      downtown: "Downtown Action Strategy along Main St (wider sidewalks, two-way streets); Campello Main Streets program"
+      drive_from_everett: "about 40 minutes outside rush hour (owner confirmed)"
+    notes: "Owner speaks Spanish only; page offers multilingual sites with the client's team or a translator writing Cape Verdean Creole / Portuguese / Haitian Creole text."
+    status: "REWRITTEN + published 2026-12-19 (post 105), indexable, removed from gd-town-noindex.php."
+
+  - slug: needham-ma
+    town: Needham
+    county: Norfolk
+    priority: P1            # past clients here
+    neighbor_towns: [Newton, Wellesley, Dedham, Dover, Westwood]
+    business_districts: [Needham Center, Needham Crossing (N2 Innovation District, Route 128)]
+    primary_industries: [professional services (law, health, finance), technology and B2B, shops and restaurants]
+    real_project:
+      - name: J. Foley Law
+        one_liner: "Bankruptcy/foreclosure lawyer with offices in Boston and Needham; attorney retired 2025 and the firm CLOSED (write in past tense). UNNAMED on the page. Files: ~/Sites/J-Foley-*, domain bankruptcy-lawyer-bostonma.com."
+      - name: HCG-it
+        one_liner: "Needham health-care IT staffing and consulting firm (hospitals, pharma, life-sciences division); WordPress site ~2013-2015 (backup ~/Sites/WP-Vik-Kapoor). NAMED on the page per owner, no link."
+    verified_facts:   # web-checked 2026-12-19
+      population_2020: 32091
+      n2_district: "Needham Crossing + Wells Ave (Newton) along Route 128; tenants incl. TripAdvisor, PTC, SharkNinja, CyberArk, Karyopharm"
+      drive_from_everett: "about 35 minutes outside rush hour (owner confirmed)"
+    status: "REWRITTEN + published 2026-12-19 (post 101), indexable, removed from gd-town-noindex.php."
+
   - slug: beverly-ma
     town: Beverly
     county: Essex

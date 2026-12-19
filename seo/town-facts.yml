@@ -94,6 +94,7 @@ towns:
       nicknames: ["Leather City", "Tanner City"]
       downtown: "Main Street reconfigured (MassWorks): wider sidewalks, two lanes instead of four; city + chamber Lease it Local program to fill storefronts (2015-2021 sources)"
       centennial_park: "307-acre business park off I-95 / Route 128 (exit 28), 40+ buildings: office, R&D, technology, manufacturing, healthcare"
+    status: "REWRITTEN + published 2026-12-19 (post 267). Pinto NOT named on the page (owner choice: site gone, domain now spam); work described as 'a Peabody recycling and demolition company'."
 
   - slug: attleboro-ma
     town: Attleboro

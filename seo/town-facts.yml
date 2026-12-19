@@ -21,13 +21,17 @@
 defaults:
   region: MA
   hq: Everett, MA
-  hq_distance_note: "GD Pro Web Designs is based in Everett, MA and works with clients here in person or remotely."
+  hq_distance_note: "GD Pro Web Designs is based in Everett, MA. The owner meets clients in person (past trips: Brockton, Framingham, Lowell, New Hampshire); phone/video between meetings. (Owner, 2026-12-19)"
+  # Past client communities (owner, 2026-12-19) - only these may claim local clients:
+  # Everett, Somerville, Boston, Newton, Jamaica Plain, Dorchester, Quincy, Waltham, Brockton,
+  # Lynn, Malden, Medford, Revere, Lexington, Cambridge, Lowell, Allston, Chelsea, East Boston,
+  # Saugus, Needham, Dedham, Wakefield, Peabody, Framingham; out of state: NH, OR, CA.
   languages: [English, Spanish]
   founded: 2005
   price_notes:
     web_design_from: 1800
     wordpress_from: 2500
-    maintenance_from_month: 450
+    maintenance_from_month: 99   # plans $99 / $199 / $349 (since 2026-10-30)
     seo_from_month: 450
 
 towns:
@@ -82,9 +86,34 @@ towns:
       - "web designer peabody ma"
     real_project:
       name: Pinto Recycling
-      one_liner: "Recycling and demolition company in Peabody — an existing GD Pro Web Designs client."
+      one_liner: "Recycling and demolition company in Peabody — a FORMER GD Pro Web Designs client (owner, 2026-12-19: no longer a client). Say 'has worked with', never 'works with'."
     intro_hook: "Peabody's Route 1 and Northshore Mall corridor is heavy on contractors, recycling and demolition outfits, auto services, and retail — businesses that live or die by local search and Google Maps."
-    context: "GD Pro Web Designs already works with Pinto Recycling in Peabody; contractor / demolition is a proven vertical for this shop across the North Shore."
+    context: "GD Pro Web Designs has worked with Pinto Recycling in Peabody (former client); contractor / demolition is a proven vertical across the North Shore."
+    verified_facts:   # web-checked 2026-12-19
+      population_2020: 54481        # Census QuickFacts
+      nicknames: ["Leather City", "Tanner City"]
+      downtown: "Main Street reconfigured (MassWorks): wider sidewalks, two lanes instead of four; city + chamber Lease it Local program to fill storefronts (2015-2021 sources)"
+      centennial_park: "307-acre business park off I-95 / Route 128 (exit 28), 40+ buildings: office, R&D, technology, manufacturing, healthcare"
+
+  - slug: attleboro-ma
+    town: Attleboro
+    county: Bristol
+    priority: P1            # most GSC impressions of any WP town page (Sep-Dec 2026)
+    neighbor_towns: [North Attleborough, Norton, Mansfield, Seekonk, Rehoboth, Rhode Island line]
+    business_districts: [Downtown near Attleboro station, Route 1 / Washington Street plazas in South Attleboro]
+    primary_industries: [jewelry and other manufacturing, contractors and home services, retail, restaurants]
+    gsc_modifiers:
+      - "attleboro web design"
+      - "contractor seo attleboro"
+      - "contractor seo north attleborough"
+      - "digital marketing for contractors attleboro"
+    real_project: null      # owner: no clients in Attleboro (2026-12-19)
+    verified_facts:   # web-checked 2026-12-19
+      population_2020: 46461        # Census QuickFacts
+      nicknames: ["Jewelry City", "Jewelry Capital of the World"]   # jewelry makers still operate
+      transit: "Attleboro station (Providence/Stoughton Line) is among the busiest commuter rail stops outside Boston (2018 count); South Attleboro station sits almost on the RI border"
+      drive_from_everett: "about an hour"
+    status: "REWRITTEN + published 2026-12-19 (post 104: post_content + city_intro + city_faqs)"
 
   - slug: beverly-ma
     town: Beverly

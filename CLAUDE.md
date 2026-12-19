@@ -539,6 +539,7 @@ A separate WordPress installation lives at `/gd-blog/`. The static site links to
 - `/gd-blog/service-area/` — service area directory
 - `/gd-blog/web-developer-ma/` — web developer page
 - `/gd-blog/` (bare WP front page) — **301s to `/`** since 2026-10-09 (`mu-plugins/gd-redirects.php` in the gd-blog repo). It was a thin duplicate of the old homepage hero. Never link to bare `/gd-blog/`; "Blog" links go to `/gd-blog/gd-news/`.
+- `/gd-blog/service-area/<town>/` — WP town pages (`service_city` CPT). **Since 2026-12-19** thin, templated ones are noindexed and kept out of the sitemap by `mu-plugins/gd-town-noindex.php` (gd-blog repo; 15 slugs). A town is rewritten with its own content (post_content + ACF `city_intro` / `city_faqs`, pushed via REST) and only then removed from that list. Facts and the owner's real client work per town: `seo/town-facts.yml`. Never claim clients in a town that isn't on the owner's past-client list.
 
 The static HTML `.htaccess` includes the WordPress mod_rewrite block so WP can function at its subpath.
 
